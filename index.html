@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechJobs Portal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    padding:40px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+}
+
+.jobs{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.job-card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.company{
+    color:#0d6efd;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.job-title{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.job-meta{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:15px;
+    color:#666;
+}
+
+.salary{
+    color:green;
+    font-weight:bold;
+}
+
+.tags{
+    margin-bottom:15px;
+}
+
+.tag{
+    display:inline-block;
+    background:#eef2ff;
+    color:#4f46e5;
+    padding:5px 10px;
+    border-radius:20px;
+    margin-right:8px;
+    margin-bottom:5px;
+    font-size:14px;
+}
+
+.apply-btn{
+    display:inline-block;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:6px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>TechJobs Portal</h1>
+        <p>Find your next remote opportunity</p>
+    </div>
+
+    <div class="jobs">
+
+        <div class="job-card">
+            <div class="company">OpenAI</div>
+
+            <h2 class="job-title">Backend Developer</h2>
+
+            <div class="job-meta">
+                <span class="location">Remote</span>
+                <span class="salary">$70,000</span>
+                <span class="posted-date">2026-06-01</span>
+            </div>
+
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Docker</span>
+            </div>
+
+            <a href="/jobs/backend-developer" class="apply-btn">
+                Apply Now
+            </a>
+        </div>
+
+        <div class="job-card">
+            <div class="company">Google</div>
+
+            <h2 class="job-title">Frontend Developer</h2>
+
+            <div class="job-meta">
+                <span class="location">London</span>
+                <span class="salary">$80,000</span>
+                <span class="posted-date">2026-06-03</span>
+            </div>
+
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+
+            <a href="/jobs/frontend-developer" class="apply-btn">
+                Apply Now
+            </a>
+        </div>
+
+        <div class="job-card">
+            <div class="company">Microsoft</div>
+
+            <h2 class="job-title">Full Stack Engineer</h2>
+
+            <div class="job-meta">
+                <span class="location">New York</span>
+                <span class="salary">$95,000</span>
+                <span class="posted-date">2026-06-05</span>
+            </div>
+
+            <div class="tags">
+                <span class="tag">Node.js</span>
+                <span class="tag">React</span>
+                <span class="tag">MongoDB</span>
+            </div>
+
+            <a href="/jobs/fullstack-engineer" class="apply-btn">
+                Apply Now
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

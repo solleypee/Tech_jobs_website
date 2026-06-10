@@ -1,0 +1,15 @@
+.myhead{
+    color: blue;
+    font-size: 24px;
+}
+.myhead{
+    background-color: lightskyblue;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+#myhead2{
+    color: red;
+    font-size: 18px;
+}
